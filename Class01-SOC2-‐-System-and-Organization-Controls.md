@@ -13,3 +13,19 @@ Examines whether system processing is accurate, valid, and complete.
 Ensures that data marked as confidential is properly protected.
 * Privacy
 Is checked and guaranteed that all personal data is collected, used, stored and processed in accordance with the highest security standards.
+## How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
+The pyramid that constitutes SOC2 is divided in three parts and starts with the base which is the:
+* Foundation, that is, the base of a house, it is formed by the Security policies which are where the procedures of a given organization are defined, these must be documented. Each policy is a part of the global set of existing policies. The main policies are: 
+ 1. Information Security Policy
+ 2. Access Control Policy
+ 3. Password Policy
+ 4. Change Management Policy
+ 5. Risk Assessment and Mitigation Policy
+ 6. Incident Response Policy
+ 7. Logging and Monitoring Policy
+ 8. Vendor Management Policy
+ 9. Data Classification Policy
+ 10. Acceptable Use Policy
+ 11. Information, Software and System Backup Policy
+ 12. Business Continuity and Disaster Recovery Plan
+

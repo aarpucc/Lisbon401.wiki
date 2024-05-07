@@ -20,9 +20,9 @@ Risk can be analyzed in two qualitative and quantitative ways:
 * Qualitative analysis is subjective and abstract and uses words such as “high”, “medium”, “low” to describe the probability and severity of the impact of a threat that exposes a vulnerability.
 * Quantitative analysis is objective and based on numbers, involving calculations to determine a monetary value associated with each risk element. They are essential to carry out a cost/benefit analysis
     * Key information required for risk analysis includes:
-AV: Asset value
-FE: Exposure factor
-ARO: Annual rate of occurrence
-SLE = Single Loss Expectancy = AV * EF
-Annual loss expectation = SLE * ARO
-Risk value = probability * impact (Probability is the probability of the threat materializing and impacting the extent of the damage).
+         * AV: Asset value
+         * FE: Exposure factor
+         * ARO: Annual rate of occurrence
+         * SLE = Single Loss Expectancy = AV * EF
+         * Annual loss expectation = SLE * ARO
+         * Risk value = probability * impact (Probability is the probability of the threat materializing and impacting the extent of the damage).

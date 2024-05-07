@@ -26,3 +26,9 @@ Risk can be analyzed in two qualitative and quantitative ways:
          * SLE = Single Loss Expectancy = AV * EF
          * Annual loss expectation = SLE * ARO
          * Risk value = probability * impact (Probability is the probability of the threat materializing and impacting the extent of the damage).
+3. Risk mitigation
+There are three acceptable ways to mitigate risks:
+Reduce
+transfer
+To accept
+Organizations need to monitor risks. How an organization decides to mitigate business risks will be the basis for security policy and management.

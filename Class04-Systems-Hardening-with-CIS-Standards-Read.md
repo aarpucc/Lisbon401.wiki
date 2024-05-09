@@ -1,5 +1,11 @@
 ## What are three benefits of following CIS Benchmarks?
 
 ## What are the seven core categories of CIS Benchmarks?
-
+* Operating system benchmarks: cover security configurations of major operating systems. ex: Microsoft Windows, Linux® and Apple OSX. Contains best practice guidelines for local and remote access restrictions, user profiles, driver installation protocols, and Internet browser settings.
+* Server Software Benchmarks: Cover security configurations of widely used server software, including Microsoft Windows Server, SQL Server, VMware®, Docker, and Kubernetes. These include Kubernetes PKI certificate configuration recommendations, API server configurations, server administrative controls, vNetwork policies, and storage restrictions.
+* Cloud Provider Benchmarks: Imply security configurations for Amazon Web Services (AWS), Microsoft® Azure, Google, IBM®, and other popular public clouds. They have guidelines for configuring identity and access management (IAM), system registration protocols, network configurations, and regulatory compliance safeguards.
+* Mobile device benchmarks target mobile operating systems, including iOS and Android, and focus on areas such as developer options and settings, operating system privacy settings, browser settings, and app permissions.
+* Network device benchmarks provide general and vendor-specific security configuration guidelines for network devices and applicable hardware from Cisco and others.
+* Desktop software benchmarks cover security settings for some of the most commonly used desktop software applications, including Microsoft Office and Exchange Server, Google Chrome, Mozilla Firefox, and Safari Browser. These benchmarks cover email privacy and server settings, mobile device management, default browser settings, and third-party software blocking.
+* The multifunction printing device benchmarks describe security best practices for configuring multifunction printers in office environments and cover topics such as updating firmware, TCP/IP settings, configuring wireless access, managing users, and sharing files.
 ## How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?

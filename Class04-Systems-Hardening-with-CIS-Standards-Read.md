@@ -1,5 +1,28 @@
 ## What are three benefits of following CIS Benchmarks?
-
+The three beneficts are:
+### Basic Controls:
+* Inventory and Control of Hardware Assets
+* Inventory and Control of Software Assets
+* Continuous Vulnerability Management 
+* Controlled Use of Administrative Privileges
+* Secure Configuration for Hardware/Software on Mobile Devices, Laptops, Workstations, Servers
+* Maintenance, Monitoring, and Analysis of Audit Logs
+### Foundational Controls:
+* Email and Web Browser Protections
+* Malware Defenses
+* Limitation and Control of Network Ports, Protocols, and Services
+* Data Recovery Capabilities
+* Secure Configuration for Network Devices, such as Firewalls, Routers, and Switches
+* Boundary Defense
+* Data Protection
+* Controlled Access Based on the Need to Know
+* Wireless Access Control
+* Account Monitoring and Control
+### Organizational Controls:
+* Implement a Security Awareness and Training Program
+* Application Software Security
+* Incident Response and Management
+* Penetration Tests and Red Team Exercises
 ## What are the seven core categories of CIS Benchmarks?
 * Operating system benchmarks: cover security configurations of major operating systems. ex: Microsoft Windows, Linux® and Apple OSX. Contains best practice guidelines for local and remote access restrictions, user profiles, driver installation protocols, and Internet browser settings.
 * Server Software Benchmarks: Cover security configurations of widely used server software, including Microsoft Windows Server, SQL Server, VMware®, Docker, and Kubernetes. These include Kubernetes PKI certificate configuration recommendations, API server configurations, server administrative controls, vNetwork policies, and storage restrictions.
@@ -18,4 +41,7 @@ Therefore, this would be a good way to promote the organization's profitability 
 * Support from industry experts: References and support for benchmarks are created by cybersecurity experts, industry leaders and government agencies, ensuring the impartiality, credibility and effectiveness of these security standards.
 * Continuous improvement: CIS benchmarks are regularly updated and optimized to address emerging threats and evolving technology landscapes. By adopting these benchmarks, your organization will always be up to date in the face of cyber threats and adapt security measures according to requirements and developments, improving cyber security.
 ### source:
-[CIS benchmarks guide](https://vulcan.io/blog/cis-benchmarks-ultimate-guide/)https://vulcan.io/blog/cis-benchmarks-ultimate-guide/
+[CIS benchmarks guide](https://vulcan.io/blog/cis-benchmarks-ultimate-guide/)
+[Center for Internet Security](https://www.cisecurity.org/)
+[BASICS OF THE CIS HARDENING GUIDELINES](https://blog.rsisecurity.com/basics-of-the-cis-hardening-guidelines/)
+

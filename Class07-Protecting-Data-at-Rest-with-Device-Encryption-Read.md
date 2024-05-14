@@ -11,6 +11,8 @@
   * Photos and videos: Stored on smartphones, computers or external hard drives are examples of data at rest until accessed or shared.
   * Database Entries: Information stored in databases, such as customer records, product catalogs, and inventory lists, is considered inactive data when it is not being actively queried or updated.
   * Archived files: ZIP files, compressed folders, or backups stored on a local drive or cloud storage service are examples of data at rest until extracted or restored.
+***
+
 ### Explain the role data encryption with regards to the CIA triad.
 Data encryption plays a crucial role in upholding the CIA's triad principles – Confidentiality, Integrity and Availability – by providing a robust layer of protection for sensitive information:
 * Confidentiality:

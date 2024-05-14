@@ -12,3 +12,15 @@
   * Database Entries: Information stored in databases, such as customer records, product catalogs, and inventory lists, is considered inactive data when it is not being actively queried or updated.
   * Archived files: ZIP files, compressed folders, or backups stored on a local drive or cloud storage service are examples of data at rest until extracted or restored.
 ### Explain the role data encryption with regards to the CIA triad.
+Data encryption plays a crucial role in upholding the CIA's triad principles – Confidentiality, Integrity and Availability – by providing a robust layer of protection for sensitive information:
+* Confidentiality:
+Encryption ensures confidentiality by scrambling data into an unreadable format using cryptographic algorithms and keys. Only authorized people with access to the decryption key can decrypt and access the original information. This prevents unauthorized users, including hackers and malicious actors, from intercepting and understanding the encrypted data, thus safeguarding its confidentiality.
+* Integrity:
+Encryption helps maintain data integrity by protecting it from unauthorized modification or tampering. When data is encrypted, any change to its encrypted form will result in an entirely different ciphertext. By comparing encrypted data with its original ciphertext, organizations can verify its integrity. If the ciphertexts do not match, this indicates that the data has been compromised, ensuring that the data remains accurate, complete and unchanged.
+* Availability:
+By preventing unauthorized access and tampering and protecting data from security breaches and unauthorized modifications, encryption helps maintain the availability of critical information. Additionally, encryption can be combined with other security measures, such as access controls and backup systems, to ensure uninterrupted access to data when needed.
+Thus, data encryption is a fundamental component of data security that aligns with the principles of the CIA triad. In this sense, by encrypting sensitive information, organizations can protect its confidentiality, maintain its integrity and indirectly contribute to its availability , thereby improving the overall cybersecurity posture and mitigating the risk of data breaches and unauthorized access.
+
+***
+source:
+[Data Protection: Data In transit vs. Data At Rest](https://www.digitalguardian.com/blog/data-protection-data-in-transit-vs-data-at-rest)

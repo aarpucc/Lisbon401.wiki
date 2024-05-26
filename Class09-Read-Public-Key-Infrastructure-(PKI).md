@@ -1,0 +1,9 @@
+## Name the three main components which make up PKI (public key infrastructure).
+* Certification Authority (CA): Acts as the trusted entity in the system. It issues digital certificates, verifies the identities of entities requesting certificates, and revokes certificates when necessary.
+* Digital Certificate: It is an electronic document that links a public key to an entity (person, website, server). Contains information such as the entity identity, the public key, the name of the issuing CA, and an expiration date.
+* Public/private key pair: This is a cryptographic key pair. The public key is used for encryption (anyone can encrypt data with it) and the private key is used for decryption (only the authorized entity has the private key for decryption).
+
+## How would you explain, to a non-technical friend, the role PKI plays in protecting traffic between your browser and a web server.
+Imagine you want to send a secure message to a friend. PKI works as a trusted third party that provides you and your friends with special locks (public keys) and keys (private keys). When you send a message, you lock it with your friend's key. This way, only your friend has the key to open it. This way, even if someone intercepts the message, they won't be able to read it because they don't have the key. This is how PKI ensures that your communication with a website is secure and private.
+## What is the main weakness of the PKI architecture?
+The main weakness of PKI is its dependence on Certificate Authorities (CAs). If a CA is compromised or behaves maliciously, it can issue fraudulent certificates, compromising the entire trust model. This can lead to man-in-the-middle attacks, where attackers intercept and decrypt secure communications.

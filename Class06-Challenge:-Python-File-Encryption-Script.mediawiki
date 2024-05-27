@@ -1,11 +1,10 @@
 #challenge class 06
-#encrypt a file
 
+   #encrypt a file
 
+   # Import libraries
 
-# Import libraries
-
-from cryptography.fernet import Fernet
+   from cryptography.fernet import Fernet
 
 
 
@@ -29,30 +28,29 @@ def loadkey():
 
 
 # generate and write a new key
-writekey()
+    writekey()
 
 #load the previously generated key and print value
 
-k = loadkey()
-print("key is " + str(k.decode('utf-8')))
-print("hello/n")
+    k = loadkey()
+    print("key is " + str(k.decode('utf-8')))
+    print("hello/n")
 
 
 #encode and convert to bytes to be suitable for encryption
 
-mensagem = "challenge 06".encode()
-print("Plaintext is " + str(mensagem.decode('utf-8')))
+    mensagem = "challenge 06".encode()
+    print("Plaintext is " + str(mensagem.decode('utf-8')))
 
 
 # initialize the Fernet class
 
-f = Fernet(k)
+    f = Fernet(k)
 
 # encrypt the message, f.encrypt() method encrypts the data passed
 
-encrypted = f.encrypt(mensagem)
-
-print("")
+    encrypted = f.encrypt(mensagem)  
+    print("")
 
 # print how it looks
-print(encrypted)
+    print(encrypted)

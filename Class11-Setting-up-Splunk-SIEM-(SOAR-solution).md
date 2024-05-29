@@ -24,3 +24,4 @@ In other words, SOAR acts as an automation mechanism and central nervous system 
 source:
 [Automated Incident Response Explained](https://cybersecurity.att.com/blogs/security-essentials/automated-incident-response-in-action-7-killer-use-cases)
 [Is Cybersecurity Automation The Future](https://www.forbes.com/sites/forbestechcouncil/2019/08/20/is-cybersecurity-automation-the-future/#4cd22ea4589c)
+[splunk/botsv1](https://github.com/splunk/botsv1)

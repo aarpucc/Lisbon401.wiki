@@ -1,5 +1,5 @@
 ## You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
-
+I think the best way, it is him Imagine that i'm a detective for the digital world! As a Cyber Threat Analyst, I'll be like a detective who tracks down and analyzes threats to computer systems and networks. I'll use my computer skills to investigate suspicious activity, like hackers trying to break in or malware trying to steal information. My goal is to identify these threats before they can cause any damage and keep our systems safe.
 ## Explain what makes PowerShell such an effective attack vector.
 PowerShell is an ideal channel to carry out these attacks due to its widespread deployment and access to all parts of a host through the .NET framework. Additionally, it is easy to develop scripts applicable to payload delivery, and because PowerShell is a trusted application, it will almost always be allowed to run scripts with impunity, some other reasons are:
 > Pre-installed on Windows:

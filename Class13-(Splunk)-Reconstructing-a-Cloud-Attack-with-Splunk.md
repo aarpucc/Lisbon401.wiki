@@ -40,3 +40,6 @@ Implementing a reverse proxy offers significant advantages in terms of security,
 
 ***
 [Splunk > Operationalize RansomWare Detections](https://www.splunk.com/en_us/blog/industries/operationalize-ransomware-detections-quickly-and-easily-with-splunk.html)
+
+***
+[Splunk certification](https://www.splunk.com/en_us/training/certification.html)

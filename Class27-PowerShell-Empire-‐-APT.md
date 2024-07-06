@@ -31,3 +31,11 @@ Four main components required to carry out an attack using PowerShell Empire:
 ### Module:
 * Function: Modules are tools and scripts used by the agent to perform specific tasks on the compromised system. This may include built-in PowerShell commands, custom scripts, or pre-configured attack techniques.
 * Examples: credential harvesting, network reconnaissance, privilege escalation, and data exfiltration modules.
+
+
+***
+
+***
+source:
+* [PowerShell Empire Framework Is No Longer Maintained](https://www.bleepingcomputer.com/news/security/powershell-empire-framework-is-no-longer-maintained/)
+* [Hacking with Empire – PowerShell Post-Exploitation Agent](https://www.hackingarticles.in/hacking-with-empire-powershell-post-exploitation-agent/)

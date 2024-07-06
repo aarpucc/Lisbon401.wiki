@@ -7,12 +7,12 @@ Main Advantage of PowerShell Empire is flexibility and comprehensive post-exploi
 ***
 
 ## What are some of the APT groups that have been known to use PS Empire and into which step of the Cyber Kill Chain does the use of PS Empire fall?
-APT Groups using PowerShell Empire and Cyber ​​Kill Chain Step
-* APT groups known to use PowerShell Empire:
-APT33: An Iranian cyber espionage group.
-APT34: Also known as OilRig, another Iranian cyber espionage group.
-APT29: Also known as Cozy Bear, a Russian cyber espionage group.
-APT10: A Chinese cyber espionage group also known as Stone Panda or MenuPass.
+
+### APT groups known to use PowerShell Empire:
+>*  APT33: An Iranian cyber espionage group.
+>*  APT34: Also known as OilRig, another Iranian cyber espionage group.
+>*  APT29: Also known as Cozy Bear, a Russian cyber espionage group.
+>*  APT10: A Chinese cyber espionage group also known as Stone Panda or MenuPass.
 
 Using PowerShell Empire typically falls into the “Command and Control” (C2) steps of the Cyber kill Chain. In step C2, attackers establish a command channel to remotely control infected hosts. They use PowerShell Empire to perform post-exploitation activities and achieve their goals.
 ***
